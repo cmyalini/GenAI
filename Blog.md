@@ -11,6 +11,9 @@ As part of my learning journey, I participated in a four-day Value Added Course 
 Throughout these four days, I explored various concepts, including Artificial Intelligence, Machine Learning, Deep Learning, Transformer Architecture, Retrieval-Augmented Generation (RAG), Agentic AI, Vector Databases, Model Context Protocol (MCP), and Multi-Agent Systems.
 The course also introduced me to several practical tools and technologies, including n8n, Zapier, Ollama, Promptfoo, and Langfuse.
 Here is a detailed overview of my four-day learning experience.
+[Group photo from the four-day Generative AI Value Added Course](images/VAC-Group-photo.jpeg)
+
+*Memories from the four-day Generative AI Value Added Course organized by iGradeAI (December 21–24, 2026).*
 
 Day 1 – Exploring the Fundamentals of AI
 
